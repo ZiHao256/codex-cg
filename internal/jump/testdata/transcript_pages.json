@@ -1,0 +1,56 @@
+{
+  "pages": [
+    {
+      "id": "page-1-home-top",
+      "rows": [
+        "/ T R A N S C R I P T /",
+        "pgup/pgdn to page",
+        "home/end to jump",
+        "q to quit",
+        "seq 01 bootstrap context",
+        "seq 02 target near top alpha marker",
+        "seq 03 neighboring context",
+        "status page 1 of 4"
+      ]
+    },
+    {
+      "id": "page-2-middle",
+      "rows": [
+        "/ T R A N S C R I P T /",
+        "pgup/pgdn to page",
+        "home/end to jump",
+        "q to quit",
+        "seq 04 middle context",
+        "seq 05 middle context",
+        "seq 06 deferred budget target",
+        "status page 2 of 4"
+      ]
+    },
+    {
+      "id": "page-3-middle",
+      "rows": [
+        "/ T R A N S C R I P T /",
+        "pgup/pgdn to page",
+        "home/end to jump",
+        "q to quit",
+        "seq 07 later context",
+        "seq 08 later context",
+        "seq 08 extra detail",
+        "status page 3 of 4"
+      ]
+    },
+    {
+      "id": "page-4-end-bottom",
+      "rows": [
+        "/ T R A N S C R I P T /",
+        "pgup/pgdn to page",
+        "home/end to jump",
+        "q to quit",
+        "seq 09 lead-in context",
+        "seq 09 extra context",
+        "footer still above target",
+        "seq 09 target near bottom omega marker"
+      ]
+    }
+  ]
+}
